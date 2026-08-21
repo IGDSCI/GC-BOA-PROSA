@@ -1,89 +1,122 @@
-const elementosAnimados = document.querySelectorAll(
+const secoesAnimadas = document.querySelectorAll(
     '.sobre, .cafes, .origem, .fazenda, .perguntas'
 );
 
-const observer = new IntersectionObserver(
-    (entries, observer) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('is-visible');
+const animacaoObserver = new IntersectionObserver(function (elementos) {
+    elementos.forEach(function (elemento) {
+        if (elemento.isIntersecting) {
+            elemento.target.classList.add('is-visible');
 
-                observer.unobserve(entry.target);
-            }
-        });
-    },
-    {
-        threshold: 0.15,
-        rootMargin: '0px 0px -60px 0px'
-    }
-);
-
-elementosAnimados.forEach(elemento => {
-    observer.observe(elemento);
+            animacaoObserver.unobserve(elemento.target);
+        }
+    });
+}, {
+    threshold: 0.15,
+    rootMargin: '0px 0px -60px 0px'
 });
 
-const linksNav = document.querySelectorAll('.div_navegacao a[href^="#"]');
-const linksMenuLateral = document.querySelectorAll('.menu_lateral_nav a');
-const secoesNav = [...linksNav].map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+secoesAnimadas.forEach(function (secao) {
+    animacaoObserver.observe(secao);
+});
 
-const ativarLinkNav = (id) => {
-    const seletor = `#${id}`;
-    linksNav.forEach(link => {
-        link.classList.toggle('is-active', link.getAttribute('href') === seletor);
-    });
-    linksMenuLateral.forEach(link => {
-        link.classList.toggle('is-active', link.getAttribute('href') === seletor);
-    });
-};
-
-const observerNav = new IntersectionObserver(
-    (entries) => {
-        const visiveis = entries.filter(entry => entry.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio);
-
-        if (visiveis.length) {
-            ativarLinkNav(visiveis[0].target.id);
-        }
-    },
-    {
-        rootMargin: '-40% 0px -45% 0px',
-        threshold: [0, 0.25, 0.5, 0.75, 1]
-    }
+const linksNav = document.querySelectorAll(
+    '.div_navegacao a[href^="#"]'
 );
 
-secoesNav.forEach(secao => observerNav.observe(secao));
+const linksMenu = document.querySelectorAll(
+    '.menu_lateral_nav a'
+);
 
-if (secoesNav.length) {
-    ativarLinkNav(secoesNav[0].id);
+const secoes = [];
+
+linksNav.forEach(function (link) {
+    const idSecao = link.getAttribute('href');
+    const secao = document.querySelector(idSecao);
+
+    if (secao) {
+        secoes.push(secao);
+    }
+});
+
+function ativarLink(id) {
+    linksNav.forEach(function (link) {
+        if (link.getAttribute('href') === '#' + id) {
+            link.classList.add('is-active');
+        } else {
+            link.classList.remove('is-active');
+        }
+    });
+
+    linksMenu.forEach(function (link) {
+        if (link.getAttribute('href') === '#' + id) {
+            link.classList.add('is-active');
+        } else {
+            link.classList.remove('is-active');
+        }
+    });
 }
 
-const menuToggle = document.querySelector('.menu_toggle');
+const navegacaoObserver = new IntersectionObserver(function (elementos) {
+    const secoesVisiveis = elementos.filter(function (elemento) {
+        return elemento.isIntersecting;
+    });
+
+    if (secoesVisiveis.length > 0) {
+        secoesVisiveis.sort(function (a, b) {
+            return b.intersectionRatio - a.intersectionRatio;
+        });
+
+        const secaoAtual = secoesVisiveis[0];
+
+        ativarLink(secaoAtual.target.id);
+    }
+}, {
+    rootMargin: '-40% 0px -45% 0px',
+    threshold: [0, 0.25, 0.5, 0.75, 1]
+});
+
+secoes.forEach(function (secao) {
+    navegacaoObserver.observe(secao);
+});
+
+if (secoes.length > 0) {
+    ativarLink(secoes[0].id);
+}
+
+const botaoMenu = document.querySelector('.menu_toggle');
 const menuLateral = document.querySelector('.menu_lateral');
-const menuOverlay = document.querySelector('.menu_overlay');
-const menuFechar = document.querySelector('.menu_fechar');
+const fundoMenu = document.querySelector('.menu_overlay');
+const botaoFechar = document.querySelector('.menu_fechar');
 
-const abrirMenu = () => {
+function abrirMenu() {
     menuLateral.classList.add('is-open');
-    menuOverlay.classList.add('is-open');
-    menuOverlay.hidden = false;
-    menuLateral.setAttribute('aria-hidden', 'false');
-    menuToggle.setAttribute('aria-expanded', 'true');
-    document.body.style.overflow = 'hidden';
-};
+    fundoMenu.classList.add('is-open');
 
-const fecharMenu = () => {
+    fundoMenu.hidden = false;
+
+    menuLateral.setAttribute('aria-hidden', 'false');
+    botaoMenu.setAttribute('aria-expanded', 'true');
+
+    document.body.style.overflow = 'hidden';
+}
+
+function fecharMenu() {
     menuLateral.classList.remove('is-open');
-    menuOverlay.classList.remove('is-open');
+    fundoMenu.classList.remove('is-open');
+
     menuLateral.setAttribute('aria-hidden', 'true');
-    menuToggle.setAttribute('aria-expanded', 'false');
+    botaoMenu.setAttribute('aria-expanded', 'false');
+
     document.body.style.overflow = '';
-    window.setTimeout(() => {
+
+    setTimeout(function () {
         if (!menuLateral.classList.contains('is-open')) {
-            menuOverlay.hidden = true;
+            fundoMenu.hidden = true;
         }
     }, 300);
-};
+}
 
-menuToggle.addEventListener('click', () => {
+botaoMenu.addEventListener('click', function () {
     if (menuLateral.classList.contains('is-open')) {
         fecharMenu();
     } else {
@@ -91,15 +124,19 @@ menuToggle.addEventListener('click', () => {
     }
 });
 
-menuFechar.addEventListener('click', fecharMenu);
-menuOverlay.addEventListener('click', fecharMenu);
+botaoFechar.addEventListener('click', fecharMenu);
 
-linksMenuLateral.forEach(link => {
+fundoMenu.addEventListener('click', fecharMenu);
+
+linksMenu.forEach(function (link) {
     link.addEventListener('click', fecharMenu);
 });
 
-document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && menuLateral.classList.contains('is-open')) {
+document.addEventListener('keydown', function (evento) {
+    if (
+        evento.key === 'Escape' &&
+        menuLateral.classList.contains('is-open')
+    ) {
         fecharMenu();
     }
 });
