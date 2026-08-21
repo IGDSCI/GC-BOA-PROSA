@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
+    <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon">
     <link rel="stylesheet" href="./index.css">
-    <title>Document</title>
+    <title>Boa Prosa</title>
 </head>
 
 <body>
@@ -16,7 +16,7 @@
         </a>
 
         <nav class="div_navegacao" aria-label="Navegação principal">
-            <a href="#inicio">Início</a>
+            <a href="#inicio" class="is-active">Início</a>
             <a href="#historia">Nossa História</a>
             <a href="#cafes">Cafés</a>
             <a href="#origem">Origem</a>
@@ -24,38 +24,58 @@
             <a href="#perguntas">Perguntas</a>
         </nav>
 
-        <a href="#cafes" class="btn_pedir_agora">
-            Pedir agora
-        </a>
+        <div class="header_acoes">
+            <button type="button" class="menu_toggle" aria-label="Abrir menu" aria-expanded="false"
+                aria-controls="menu_lateral">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <a href="https://wa.me/5599999999999?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20caf%C3%A9%20da%20Boa%20Prosa."
+                class="btn_pedir_agora" target="_blank" rel="noopener noreferrer">
+                Pedir agora
+            </a>
+        </div>
     </header>
+    <div class="menu_overlay" hidden></div>
+    <aside class="menu_lateral" id="menu_lateral" aria-hidden="true" aria-label="Menu de navegação">
+        <div class="menu_lateral_topo">
+            <span class="marca_sobrelinha_menu">Café especial</span>
+            <span class="titulo_marca">Boa Prosa</span>
+            <button type="button" class="menu_fechar" aria-label="Fechar menu"></button>
+        </div>
+        <nav class="menu_lateral_nav">
+            <a href="#inicio">Início</a>
+            <a href="#historia">Nossa História</a>
+            <a href="#cafes">Cafés</a>
+            <a href="#origem">Origem</a>
+            <a href="#fazenda">Fazenda</a>
+            <a href="#perguntas">Perguntas</a>
+        </nav>
+        <a href="https://wa.me/5599999999999?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20caf%C3%A9%20da%20Boa%20Prosa." class="menu_lateral_pedir" target="_blank" rel="noopener noreferrer">Pedir agora</a>
+    </aside>
 
     <section class="hero" id="inicio">
         <div class="hero_content">
             <span>Do campo para a sua mesa</span>
             <h1>Café que<br> aproxima.</h1>
-            <p>Cultivado com cuidado para estar presente nos bons momentos, nas conversas e nas histórias compartilhadas
-            </p>
+            <p>Cultivado com cuidado para estar presente nos bons momentos, nas conversas e nas histórias compartilhadas</p>
             <a href="#cafes" class="hero_button">Conheça nossos cafés</a>
         </div>
     </section>
 
     <section class="sobre" id="historia">
-
         <div class="sobre_imagem">
             <img src="./assets/familia.png" alt="Pessoas compartilhando um café">
         </div>
 
         <div class="sobre_conteudo">
-            <span class="section_label">Nossa história</span>
+            <div>
+                <span class="section_label">Nossa história</span>
+                <h2>Café bom é aquele que <em>aproxima.</em></h2>
+            </div>
 
-            <h2>
-                Café bom é aquele
-                que <em>aproxima.</em>
-            </h2>
-
-            <p>
-                A Boa Prosa nasceu de uma ideia simples: algumas das melhores conversas começam com uma xícara de café.
-            </p>
+            <p>A Boa Prosa nasceu de uma ideia simples: algumas das melhores conversas começam com uma xícara de café.</p>
 
             <p>
                 Por isso, buscamos cafés especiais desde sua origem, valorizando cada detalhe e cada etapa até chegar à
@@ -68,27 +88,18 @@
                 os encontros, as conversas, as histórias compartilhadas e os bons momentos que ficam
             </p>
         </div>
-
     </section>
 
     <section class="cafes" id="cafes">
-
         <div class="cafes_header">
-
             <div>
                 <span class="section_label">Feito para bons momentos</span>
-
-                <h2>
-                    Nossos cafés
-                </h2>
+                <h2>Nossos cafés</h2>
             </div>
-
         </div>
-
 
         <div class="cafes_grid">
             <article class="cafe_card">
-
                 <div class="cafe_imagem">
                     <img src="./assets/cafe_01.png" alt="Café Boa Prosa">
                 </div>
@@ -109,9 +120,9 @@
                     <div class="cafe_footer">
                         <strong>R$ 32,00</strong>
 
-                        <button>
+                        <a href="https://wa.me/5599999999999?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20o%20caf%C3%A9%20Boa%20Prosa%20Cl%C3%A1ssico." target="_blank" rel="noopener noreferrer">
                             Pedir agora
-                        </button>
+                        </a>
                     </div>
                 </div>
             </article>
@@ -137,17 +148,14 @@
                     <div class="cafe_footer">
                         <strong>R$ 38,00</strong>
 
-                        <button>
+                        <a href="https://wa.me/5599999999999?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20o%20caf%C3%A9%20Prosa%20Especial." target="_blank" rel="noopener noreferrer">
                             Pedir agora
-                        </button>
+                        </a>
                     </div>
-
                 </div>
-
             </article>
 
             <article class="cafe_card">
-
                 <div class="cafe_imagem">
                     <img src="./assets/cafe_03.png" alt="Café especial Boa Prosa">
                 </div>
@@ -169,17 +177,13 @@
                     <div class="cafe_footer">
                         <strong>R$ 42,00</strong>
 
-                        <button>
+                        <a href="https://wa.me/5599999999999?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20o%20caf%C3%A9%20Boa%20Prosa%20Origem." target="_blank" rel="noopener noreferrer">
                             Pedir agora
-                        </button>
+                        </a>
                     </div>
-
                 </div>
-
             </article>
-
         </div>
-
     </section>
 
     <section class="origem" id="origem" aria-labelledby="origem-titulo">
@@ -188,8 +192,7 @@
                 <span class="section_label">Uma curiosidade da Boa Prosa</span>
                 <h2 id="origem-titulo">Do campo à sua <em>xícara.</em></h2>
             </div>
-            <p>Conheça o caminho que transforma uma pequena muda em uma xícara cheia de aroma, sabor e boas histórias.
-            </p>
+            <p>Conheça o caminho que transforma uma pequena muda em uma xícara cheia de aroma, sabor e boas histórias.</p>
         </div>
 
         <div class="jornada" aria-label="Etapas de produção do café">
@@ -197,48 +200,42 @@
                 <div class="etapa_numero">01</div>
                 <img src="./assets/step_platio.png" width="150px">
                 <h3>Plantio</h3>
-                <p>Tudo começa com a muda de café, cultivada em regiões onde clima, altitude e solo favorecem o
-                    desenvolvimento dos grãos.</p>
+                <p>Tudo começa com a muda de café, cultivada em regiões onde clima, altitude e solo favorecem o desenvolvimento dos grãos.</p>
             </article>
 
             <article class="etapa">
                 <div class="etapa_numero">02</div>
                 <img src="./assets/step_floral.png" width="150px">
                 <h3>Florada</h3>
-                <p>Depois de crescer, o cafeeiro floresce. Das pequenas flores surgem os frutos que, com o tempo, vão
-                    amadurecendo.</p>
+                <p>Depois de crescer, o cafeeiro floresce. Das pequenas flores surgem os frutos que, com o tempo, vão amadurecendo.</p>
             </article>
 
             <article class="etapa">
                 <div class="etapa_numero">03</div>
                 <img src="./assets/step_colheita.png" width="150px">
                 <h3>Colheita</h3>
-                <p>Quando os frutos estão maduros, chega a hora da colheita. É nesse momento que os melhores frutos são
-                    selecionados.</p>
+                <p>Quando os frutos estão maduros, chega a hora da colheita. É nesse momento que os melhores frutos são selecionados.</p>
             </article>
 
             <article class="etapa">
                 <div class="etapa_numero">04</div>
                 <img src="./assets/step_secagem.png" width="150px">
                 <h3>Secagem</h3>
-                <p>Após a colheita, os frutos passam por secagem — etapa fundamental para preservar a qualidade e
-                    desenvolver as características do café.</p>
+                <p>Após a colheita, os frutos passam por secagem — etapa fundamental para preservar a qualidade e desenvolver as características do café.</p>
             </article>
 
             <article class="etapa">
                 <div class="etapa_numero">05</div>
                 <img src="./assets/step_torra.png" width="150px">
                 <h3>Torra</h3>
-                <p>Os grãos verdes são torrados em diferentes temperaturas e tempos. É aqui que aromas, sabores e a
-                    personalidade do café começam a aparecer.</p>
+                <p>Os grãos verdes são torrados em diferentes temperaturas e tempos. É aqui que aromas, sabores e a personalidade do café começam a aparecer.</p>
             </article>
 
             <article class="etapa">
                 <div class="etapa_numero">06</div>
                 <img src="./assets/step_produto_final.png" width="150px">
                 <h3>Na xícara</h3>
-                <p>Depois de torrado e moído, o café finalmente é preparado. Todo o caminho termina em uma xícara e uma
-                    boa prosa.</p>
+                <p>Depois de torrado e moído, o café finalmente é preparado. Todo o caminho termina em uma xícara e uma boa prosa.</p>
             </article>
         </div>
     </section>
@@ -249,8 +246,7 @@
                 <span class="section_label">De onde vem a Boa Prosa</span>
                 <h2 id="fazenda-titulo">O café começa bem <em>antes da xícara.</em></h2>
             </div>
-            <p>Entre montanhas, mãos experientes e colheitas cuidadosas, a fazenda é onde cada grão ganha a sua
-                história.</p>
+            <p>Entre montanhas, mãos experientes e colheitas cuidadosas, a fazenda é onde cada grão ganha a sua história.</p>
         </div>
 
         <div class="fazenda_galeria">
@@ -353,8 +349,7 @@
         <div class="footer_linhas">
             <div class="footer_apresentacao">
                 <a href="#inicio" class="footer_marca">Boa Prosa</a>
-                <p>Café especial que transforma conversas em bons momentos. Feito com carinho para quem valoriza uma boa
-                    prosa.</p>
+                <p>Café especial que transforma conversas em bons momentos. Feito com carinho para quem valoriza uma boa prosa.</p>
             </div>
             <div class="footer_coluna">
                 <span class="footer_titulo">Navegue</span>
@@ -362,18 +357,19 @@
                 <a href="#cafes">Nossos cafés</a>
                 <a href="#origem">Do grão à xícara</a>
                 <a href="#fazenda">A fazenda</a>
+                <a href="#perguntas">Perguntas</a>
             </div>
             <div class="footer_coluna">
                 <span class="footer_titulo">Contato</span>
                 <a href="mailto:ola@boaprosa.com.br">ola@boaprosa.com.br</a>
-                <a href="#">WhatsApp</a>
-                <a href="#">Instagram</a>
+                <a href="https://wa.me/5599999999999?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20caf%C3%A9%20da%20Boa%20Prosa." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
             </div>
             <div class="footer_coluna footer_horario">
                 <span class="footer_titulo">Horário</span>
-                <span>Seg – Sex: 8h – 18h</span>
-                <span>Sáb: 9h – 14h</span>
-                <span>Dom: fechado</span>
+                <span class="footer_horario">Seg – Sex: 8h – 18h</span>
+                <span class="footer_horario">Sáb: 9h – 14h</span>
+                <span class="footer_horario">Dom: fechado</span>
             </div>
         </div>
 
@@ -384,35 +380,111 @@
     </footer>
 
     <script>
-    const elementosAnimados = document.querySelectorAll(
-        '.sobre, .cafes, .origem, .fazenda, .perguntas'
-    );
+        const elementosAnimados = document.querySelectorAll(
+            '.sobre, .cafes, .origem, .fazenda, .perguntas'
+        );
 
-    const observer = new IntersectionObserver(
-        (entries, observer) => {
+        const observer = new IntersectionObserver(
+            (entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
 
-            entries.forEach(entry => {
+                        observer.unobserve(entry.target);
+                    }
+                });
+            },
+            {
+                threshold: 0.15,
+                rootMargin: '0px 0px -60px 0px'
+            }
+        );
 
-                if (entry.isIntersecting) {
+        elementosAnimados.forEach(elemento => {
+            observer.observe(elemento);
+        });
 
-                    entry.target.classList.add('is-visible');
+        const linksNav = document.querySelectorAll('.div_navegacao a[href^="#"]');
+        const linksMenuLateral = document.querySelectorAll('.menu_lateral_nav a');
+        const secoesNav = [...linksNav].map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
 
-                    observer.unobserve(entry.target);
-                }
-
+        const ativarLinkNav = (id) => {
+            const seletor = `#${id}`;
+            linksNav.forEach(link => {
+                link.classList.toggle('is-active', link.getAttribute('href') === seletor);
             });
+            linksMenuLateral.forEach(link => {
+                link.classList.toggle('is-active', link.getAttribute('href') === seletor);
+            });
+        };
 
-        },
-        {
-            threshold: 0.15,
-            rootMargin: '0px 0px -60px 0px'
+        const observerNav = new IntersectionObserver(
+            (entries) => {
+                const visiveis = entries.filter(entry => entry.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+
+                if (visiveis.length) {
+                    ativarLinkNav(visiveis[0].target.id);
+                }
+            },
+            {
+                rootMargin: '-40% 0px -45% 0px',
+                threshold: [0, 0.25, 0.5, 0.75, 1]
+            }
+        );
+
+        secoesNav.forEach(secao => observerNav.observe(secao));
+
+        if (secoesNav.length) {
+            ativarLinkNav(secoesNav[0].id);
         }
-    );
 
-    elementosAnimados.forEach(elemento => {
-        observer.observe(elemento);
-    });
-</script>
+        const menuToggle = document.querySelector('.menu_toggle');
+        const menuLateral = document.querySelector('.menu_lateral');
+        const menuOverlay = document.querySelector('.menu_overlay');
+        const menuFechar = document.querySelector('.menu_fechar');
+
+        const abrirMenu = () => {
+            menuLateral.classList.add('is-open');
+            menuOverlay.classList.add('is-open');
+            menuOverlay.hidden = false;
+            menuLateral.setAttribute('aria-hidden', 'false');
+            menuToggle.setAttribute('aria-expanded', 'true');
+            document.body.style.overflow = 'hidden';
+        };
+
+        const fecharMenu = () => {
+            menuLateral.classList.remove('is-open');
+            menuOverlay.classList.remove('is-open');
+            menuLateral.setAttribute('aria-hidden', 'true');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            document.body.style.overflow = '';
+            window.setTimeout(() => {
+                if (!menuLateral.classList.contains('is-open')) {
+                    menuOverlay.hidden = true;
+                }
+            }, 300);
+        };
+
+        menuToggle.addEventListener('click', () => {
+            if (menuLateral.classList.contains('is-open')) {
+                fecharMenu();
+            } else {
+                abrirMenu();
+            }
+        });
+
+        menuFechar.addEventListener('click', fecharMenu);
+        menuOverlay.addEventListener('click', fecharMenu);
+
+        linksMenuLateral.forEach(link => {
+            link.addEventListener('click', fecharMenu);
+        });
+
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && menuLateral.classList.contains('is-open')) {
+                fecharMenu();
+            }
+        });
+    </script>
 </body>
-
 </html>
