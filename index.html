@@ -2,13 +2,26 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
-    <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon">
-    <link rel="stylesheet" href="./index.css">
-    <meta name="description" content="Boa Prosa — cafés especiais que aproximam. Conheça nossa história, nossos cafés e todo o cuidado por trás de cada grão, do campo à sua mesa.">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+    <title>Boa Prosa | Cafés especiais</title>
+    <meta name="description" content="Cafés especiais Boa Prosa, cultivados e torrados com cuidado: Intenso, Fazenda, Reserva, Serra, Aurora e Cerrado. Conheça nossa fazenda e peça pelo WhatsApp.">
     <meta name="author" content="Gustavo dos Santos Capeletti">
-    <meta property="og:image" content="./assets/logo.png">
-    <title>Boa Prosa | Café Especial</title>
+    <meta name="theme-color" content="#f4efe7">
+    <link rel="canonical" href="https://boaprosa.com.br/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Boa Prosa">
+    <meta property="og:url" content="https://boaprosa.com.br/">
+    <meta property="og:title" content="Boa Prosa | Cafés especiais">
+    <meta property="og:description" content="Cafés especiais cultivados com cuidado para estar presente nos bons momentos. Conheça nossos cafés e peça pelo WhatsApp.">
+    <meta property="og:image" content="https://boaprosa.com.br/img/compartilhar.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Plantação de café da fazenda Boa Prosa entre montanhas">
+    <link rel="icon" href="./img/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="./img/icone_apple.png">
+    <link rel="preload" as="image" href="./img/fazenda_01.jpg">
+    <link rel="stylesheet" href="./index.css?v=6">
 </head>
 
 <body>
@@ -34,7 +47,7 @@
                 <span></span>
                 <span></span>
             </button>
-            <a href="https://wa.me/5599999999999?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20caf%C3%A9%20da%20Boa%20Prosa."
+            <a href="https://wa.me/5599999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Boa%20Prosa%20e%20gostaria%20de%20fazer%20um%20pedido.%20Podem%20me%20ajudar%20a%20escolher%20o%20caf%C3%A9%3F"
                 class="btn_pedir_agora" target="_blank" rel="noopener noreferrer">
                 Pedir agora
             </a>
@@ -55,332 +68,430 @@
             <a href="#fazenda">Fazenda</a>
             <a href="#perguntas">Perguntas</a>
         </nav>
-        <a href="https://wa.me/5599999999999?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20caf%C3%A9%20da%20Boa%20Prosa." class="menu_lateral_pedir" target="_blank" rel="noopener noreferrer">Pedir agora</a>
+        <a href="https://wa.me/5599999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Boa%20Prosa%20e%20gostaria%20de%20fazer%20um%20pedido.%20Podem%20me%20ajudar%20a%20escolher%20o%20caf%C3%A9%3F" class="menu_lateral_pedir" target="_blank" rel="noopener noreferrer">Pedir agora</a>
     </aside>
 
-    <section class="hero" id="inicio">
-        <div class="hero_content">
-            <span>Do campo para a sua mesa</span>
-            <h1>Café que<br> aproxima.</h1>
-            <p>Cultivado com cuidado para estar presente nos bons momentos, nas conversas e nas histórias compartilhadas</p>
-            <a href="#cafes" class="hero_button">Conheça nossos cafés</a>
-        </div>
-    </section>
+    <div class="rolagem" id="rolagem">
+        <section class="hero" id="inicio">
+            <div class="hero_content">
+                <span>Do campo para a sua mesa</span>
+                <h1>Café que<br> aproxima.</h1>
+                <p>Cultivado com cuidado para estar presente nos bons momentos, nas conversas e nas histórias compartilhadas.</p>
+                <a href="#cafes" class="hero_button">Conheça nossos cafés</a>
+            </div>
+        </section>
 
-    <section class="sobre" id="historia">
-        <div class="sobre_imagem">
-            <img src="./assets/familia.png" alt="Pessoas compartilhando um café">
-        </div>
-
-        <div class="sobre_conteudo">
-            <div>
-                <span class="section_label">Nossa história</span>
-                <h2>Café bom é aquele que <em>aproxima.</em></h2>
+        <section class="sobre" id="historia">
+            <div class="sobre_imagem">
+                <img src="./img/familia.jpg" width="1259" height="845" alt="Família reunida à mesa tomando café juntos">
             </div>
 
-            <p>A Boa Prosa nasceu de uma ideia simples: algumas das melhores conversas começam com uma xícara de café.</p>
-
-            <p>
-                Por isso, buscamos cafés especiais desde sua origem, valorizando cada detalhe e cada etapa até chegar à
-                sua mesa. Do cuidado com a terra à seleção dos melhores grãos, cada escolha é feita para preservar a
-                qualidade e o sabor que queremos compartilhar com você.
-            </p>
-
-            <p>
-                Afinal, para nós, café não é apenas o que está dentro da xícara, mas tudo o que acontece ao redor dela:
-                os encontros, as conversas, as histórias compartilhadas e os bons momentos que ficam
-            </p>
-        </div>
-    </section>
-
-    <section class="cafes" id="cafes">
-        <div class="cafes_header">
-            <div>
-                <span class="section_label">Feito para bons momentos</span>
-                <h2>Nossos cafés</h2>
-            </div>
-        </div>
-
-        <div class="cafes_grid">
-            <article class="cafe_card">
-                <div class="cafe_imagem">
-                    <img src="./assets/cafe_01.png" alt="Café Boa Prosa">
+            <div class="sobre_conteudo">
+                <div>
+                    <span class="section_label">Nossa história</span>
+                    <h2>Café bom é aquele que <em>aproxima.</em></h2>
                 </div>
 
-                <div class="cafe_info">
-                    <div class="cafe_meta">
-                        <span>TORRA MÉDIA</span>
-                        <span>250g</span>
+                <p>A Boa Prosa nasceu de uma ideia simples: algumas das melhores conversas começam com uma xícara de café.</p>
+
+                <p>
+                    Por isso, buscamos cafés especiais desde sua origem, valorizando cada detalhe e cada etapa até chegar à
+                    sua mesa. Do cuidado com a terra à seleção dos melhores grãos, cada escolha é feita para preservar a
+                    qualidade e o sabor que queremos compartilhar com você.
+                </p>
+
+                <p>
+                    Afinal, para nós, café não é apenas o que está dentro da xícara, mas tudo o que acontece ao redor dela:
+                    os encontros, as conversas, as histórias compartilhadas e os bons momentos que ficam.
+                </p>
+            </div>
+        </section>
+
+        <section class="cafes" id="cafes">
+            <div class="cafes_header">
+                <div>
+                    <span class="section_label">Feito para bons momentos</span>
+                    <h2>Nossos cafés</h2>
+                    <p>Seis cafés com personalidades diferentes, torrados com cuidado para acompanhar cada tipo de prosa.</p>
+                </div>
+            </div>
+
+            <div class="cafes_grid">
+                <article class="cafe_card">
+                    <div class="cafe_imagem">
+                        <img src="./img/cafe_01.jpg" width="1200" height="751" alt="Pacote do café Boa Prosa Intenso" loading="lazy" data-ampliar="cafes">
                     </div>
 
-                    <h3>Boa Prosa Clássico</h3>
+                    <div class="cafe_info">
+                        <div class="cafe_meta">
+                            <span>TORRA MÉDIO-ESCURA</span>
+                            <span>250g</span>
+                        </div>
 
-                    <p>
-                        Equilibrado e encorpado, com notas de chocolate, caramelo e castanhas. Uma torra média que traz
-                        doçura e intensidade na medida certa, perfeito para acompanhar uma boa conversa.
-                    </p>
+                        <h3>Boa Prosa Intenso</h3>
 
-                    <div class="cafe_footer">
-                        <strong>R$ 32,00</strong>
+                        <p>
+                            Encorpado e marcante, com notas de chocolate amargo, caramelo e castanhas.
+                            Para quem gosta de um café forte, que vai bem puro ou com leite.
+                        </p>
 
-                        <a href="https://wa.me/5599999999999?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20o%20caf%C3%A9%20Boa%20Prosa%20Cl%C3%A1ssico." target="_blank" rel="noopener noreferrer">
-                            Pedir agora
-                        </a>
+                        <div class="cafe_footer">
+                            <strong>R$ 32,00</strong>
+
+                            <a href="https://wa.me/5599999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Boa%20Prosa%20e%20gostaria%20de%20pedir%20o%20caf%C3%A9%20Intenso%20(250g,%20R%24%2032,00).%0A%0APodem%20me%20informar%20as%20op%C3%A7%C3%B5es%20de%20moagem%20e%20o%20valor%20da%20entrega%3F" target="_blank" rel="noopener noreferrer">
+                                Pedir agora
+                            </a>
+                        </div>
                     </div>
-                </div>
-            </article>
+                </article>
 
-            <article class="cafe_card">
-                <div class="cafe_imagem">
-                    <img src="./assets/cafe_02.png" alt="Café especial Boa Prosa">
-                </div>
-
-                <div class="cafe_info">
-                    <div class="cafe_meta">
-                        <span>TORRA MÉDIA</span>
-                        <span>250g</span>
-                    </div>
-
-                    <h3>Prosa Especial</h3>
-
-                    <p>
-                        Aromático e delicadamente frutado, revela notas de frutas vermelhas, mel e chocolate. Um café de
-                        torra média, com acidez equilibrada e final doce e agradável.
-                    </p>
-
-                    <div class="cafe_footer">
-                        <strong>R$ 38,00</strong>
-
-                        <a href="https://wa.me/5599999999999?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20o%20caf%C3%A9%20Prosa%20Especial." target="_blank" rel="noopener noreferrer">
-                            Pedir agora
-                        </a>
-                    </div>
-                </div>
-            </article>
-
-            <article class="cafe_card">
-                <div class="cafe_imagem">
-                    <img src="./assets/cafe_03.png" alt="Café especial Boa Prosa">
-                </div>
-
-                <div class="cafe_info">
-
-                    <div class="cafe_meta">
-                        <span>TORRA CLARA</span>
-                        <span>250g</span>
+                <article class="cafe_card">
+                    <div class="cafe_imagem">
+                        <img src="./img/cafe_04.jpg" width="1200" height="751" alt="Pacote do café Boa Prosa Fazenda" loading="lazy" data-ampliar="cafes">
                     </div>
 
-                    <h3>Boa Prosa Origem</h3>
+                    <div class="cafe_info">
+                        <div class="cafe_meta">
+                            <span>TORRA MÉDIA</span>
+                            <span>250g</span>
+                        </div>
 
-                    <p>
-                        Leve e elegante, com notas de frutas amarelas, mel e flores. A torra clara preserva a delicadeza
-                        dos grãos e destaca uma xícara aromática, fresca e cheia de personalidade.
-                    </p>
+                        <h3>Boa Prosa Fazenda</h3>
 
-                    <div class="cafe_footer">
-                        <strong>R$ 42,00</strong>
+                        <p>
+                            Equilibrado e macio, com notas de chocolate ao leite e rapadura. O café
+                            do dia a dia, colhido e selecionado com cuidado na nossa fazenda.
+                        </p>
 
-                        <a href="https://wa.me/5599999999999?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20o%20caf%C3%A9%20Boa%20Prosa%20Origem." target="_blank" rel="noopener noreferrer">
-                            Pedir agora
-                        </a>
+                        <div class="cafe_footer">
+                            <strong>R$ 34,00</strong>
+
+                            <a href="https://wa.me/5599999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Boa%20Prosa%20e%20gostaria%20de%20pedir%20o%20caf%C3%A9%20Fazenda%20(250g,%20R%24%2034,00).%0A%0APodem%20me%20informar%20as%20op%C3%A7%C3%B5es%20de%20moagem%20e%20o%20valor%20da%20entrega%3F" target="_blank" rel="noopener noreferrer">
+                                Pedir agora
+                            </a>
+                        </div>
                     </div>
+                </article>
+
+                <article class="cafe_card">
+                    <div class="cafe_imagem">
+                        <img src="./img/cafe_02.jpg" width="1200" height="751" alt="Pacote do café Boa Prosa Reserva" loading="lazy" data-ampliar="cafes">
+                    </div>
+
+                    <div class="cafe_info">
+                        <div class="cafe_meta">
+                            <span>TORRA MÉDIA</span>
+                            <span>250g</span>
+                        </div>
+
+                        <h3>Boa Prosa Reserva</h3>
+
+                        <p>
+                            Grãos selecionados à mão, com notas de frutas vermelhas, mel e cacau.
+                            Acidez delicada e um final longo e adocicado.
+                        </p>
+
+                        <div class="cafe_footer">
+                            <strong>R$ 44,00</strong>
+
+                            <a href="https://wa.me/5599999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Boa%20Prosa%20e%20gostaria%20de%20pedir%20o%20caf%C3%A9%20Reserva%20(250g,%20R%24%2044,00).%0A%0APodem%20me%20informar%20as%20op%C3%A7%C3%B5es%20de%20moagem%20e%20o%20valor%20da%20entrega%3F" target="_blank" rel="noopener noreferrer">
+                                Pedir agora
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="cafe_card">
+                    <div class="cafe_imagem">
+                        <img src="./img/cafe_05.jpg" width="1200" height="751" alt="Pacote do café Boa Prosa Serra" loading="lazy" data-ampliar="cafes">
+                    </div>
+
+                    <div class="cafe_info">
+                        <div class="cafe_meta">
+                            <span>TORRA MÉDIA</span>
+                            <span>250g</span>
+                        </div>
+
+                        <h3>Boa Prosa Serra</h3>
+
+                        <p>
+                            Cultivado nas partes mais altas da fazenda, com notas de laranja, melaço
+                            e chocolate. Uma xícara viva, doce e bem equilibrada.
+                        </p>
+
+                        <div class="cafe_footer">
+                            <strong>R$ 39,00</strong>
+
+                            <a href="https://wa.me/5599999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Boa%20Prosa%20e%20gostaria%20de%20pedir%20o%20caf%C3%A9%20Serra%20(250g,%20R%24%2039,00).%0A%0APodem%20me%20informar%20as%20op%C3%A7%C3%B5es%20de%20moagem%20e%20o%20valor%20da%20entrega%3F" target="_blank" rel="noopener noreferrer">
+                                Pedir agora
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="cafe_card">
+                    <div class="cafe_imagem">
+                        <img src="./img/cafe_03.jpg" width="1200" height="751" alt="Pacote do café Boa Prosa Aurora" loading="lazy" data-ampliar="cafes">
+                    </div>
+
+                    <div class="cafe_info">
+                        <div class="cafe_meta">
+                            <span>TORRA CLARA</span>
+                            <span>250g</span>
+                        </div>
+
+                        <h3>Boa Prosa Aurora</h3>
+
+                        <p>
+                            Leve e floral, com notas de frutas amarelas, flor de laranjeira e mel.
+                            Perfeito para métodos filtrados e para as primeiras horas do dia.
+                        </p>
+
+                        <div class="cafe_footer">
+                            <strong>R$ 42,00</strong>
+
+                            <a href="https://wa.me/5599999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Boa%20Prosa%20e%20gostaria%20de%20pedir%20o%20caf%C3%A9%20Aurora%20(250g,%20R%24%2042,00).%0A%0APodem%20me%20informar%20as%20op%C3%A7%C3%B5es%20de%20moagem%20e%20o%20valor%20da%20entrega%3F" target="_blank" rel="noopener noreferrer">
+                                Pedir agora
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="cafe_card">
+                    <div class="cafe_imagem">
+                        <img src="./img/cafe_06.jpg" width="1200" height="751" alt="Pacote do café Boa Prosa Cerrado" loading="lazy" data-ampliar="cafes">
+                    </div>
+
+                    <div class="cafe_info">
+                        <div class="cafe_meta">
+                            <span>TORRA MÉDIA</span>
+                            <span>250g</span>
+                        </div>
+
+                        <h3>Boa Prosa Cerrado</h3>
+
+                        <p>
+                            Doce e aveludado, com notas de caramelo, nozes e baunilha. Baixa acidez
+                            e corpo redondo, ótimo para o espresso.
+                        </p>
+
+                        <div class="cafe_footer">
+                            <strong>R$ 36,00</strong>
+
+                            <a href="https://wa.me/5599999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Boa%20Prosa%20e%20gostaria%20de%20pedir%20o%20caf%C3%A9%20Cerrado%20(250g,%20R%24%2036,00).%0A%0APodem%20me%20informar%20as%20op%C3%A7%C3%B5es%20de%20moagem%20e%20o%20valor%20da%20entrega%3F" target="_blank" rel="noopener noreferrer">
+                                Pedir agora
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="origem" id="origem" aria-labelledby="origem-titulo">
+            <div class="origem_intro">
+                <div>
+                    <span class="section_label">Uma curiosidade da Boa Prosa</span>
+                    <h2 id="origem-titulo">Do campo à sua <em>xícara.</em></h2>
                 </div>
-            </article>
-        </div>
-    </section>
-
-    <section class="origem" id="origem" aria-labelledby="origem-titulo">
-        <div class="origem_intro">
-            <div>
-                <span class="section_label">Uma curiosidade da Boa Prosa</span>
-                <h2 id="origem-titulo">Do campo à sua <em>xícara.</em></h2>
+                <p>Conheça o caminho que transforma uma pequena muda em uma xícara cheia de aroma, sabor e boas histórias.</p>
             </div>
-            <p>Conheça o caminho que transforma uma pequena muda em uma xícara cheia de aroma, sabor e boas histórias.</p>
-        </div>
 
-        <div class="jornada" aria-label="Etapas de produção do café">
-            <article class="etapa">
-                <div class="etapa_numero">01</div>
-                <img src="./assets/step_platio.png" width="150px">
-                <h3>Plantio</h3>
-                <p>Tudo começa com a muda de café, cultivada em regiões onde clima, altitude e solo favorecem o desenvolvimento dos grãos.</p>
-            </article>
+            <div class="jornada" aria-label="Etapas de produção do café">
+                <article class="etapa">
+                    <div class="etapa_numero">01</div>
+                    <img src="./img/step_platio.png" alt="" width="160" height="160" loading="lazy">
+                    <h3>Plantio</h3>
+                    <p>Tudo começa com a muda de café, cultivada em regiões onde clima, altitude e solo favorecem o desenvolvimento dos grãos.</p>
+                </article>
 
-            <article class="etapa">
-                <div class="etapa_numero">02</div>
-                <img src="./assets/step_floral.png" width="150px">
-                <h3>Florada</h3>
-                <p>Depois de crescer, o cafeeiro floresce. Das pequenas flores surgem os frutos que, com o tempo, vão amadurecendo.</p>
-            </article>
+                <article class="etapa">
+                    <div class="etapa_numero">02</div>
+                    <img src="./img/step_floral.png" alt="" width="160" height="160" loading="lazy">
+                    <h3>Florada</h3>
+                    <p>Depois de crescer, o cafeeiro floresce. Das pequenas flores surgem os frutos que, com o tempo, vão amadurecendo.</p>
+                </article>
 
-            <article class="etapa">
-                <div class="etapa_numero">03</div>
-                <img src="./assets/step_colheita.png" width="150px">
-                <h3>Colheita</h3>
-                <p>Quando os frutos estão maduros, chega a hora da colheita. É nesse momento que os melhores frutos são selecionados.</p>
-            </article>
+                <article class="etapa">
+                    <div class="etapa_numero">03</div>
+                    <img src="./img/step_colheita.png" alt="" width="160" height="160" loading="lazy">
+                    <h3>Colheita</h3>
+                    <p>Quando os frutos estão maduros, chega a hora da colheita. É nesse momento que os melhores frutos são selecionados.</p>
+                </article>
 
-            <article class="etapa">
-                <div class="etapa_numero">04</div>
-                <img src="./assets/step_secagem.png" width="150px">
-                <h3>Secagem</h3>
-                <p>Após a colheita, os frutos passam por secagem — etapa fundamental para preservar a qualidade e desenvolver as características do café.</p>
-            </article>
+                <article class="etapa">
+                    <div class="etapa_numero">04</div>
+                    <img src="./img/step_secagem.png" alt="" width="160" height="160" loading="lazy">
+                    <h3>Secagem</h3>
+                    <p>Após a colheita, os frutos passam por secagem — etapa fundamental para preservar a qualidade e desenvolver as características do café.</p>
+                </article>
 
-            <article class="etapa">
-                <div class="etapa_numero">05</div>
-                <img src="./assets/step_torra.png" width="150px">
-                <h3>Torra</h3>
-                <p>Os grãos verdes são torrados em diferentes temperaturas e tempos. É aqui que aromas, sabores e a personalidade do café começam a aparecer.</p>
-            </article>
+                <article class="etapa">
+                    <div class="etapa_numero">05</div>
+                    <img src="./img/step_torra.png" alt="" width="160" height="160" loading="lazy">
+                    <h3>Torra</h3>
+                    <p>Os grãos verdes são torrados em diferentes temperaturas e tempos. É aqui que aromas, sabores e a personalidade do café começam a aparecer.</p>
+                </article>
 
-            <article class="etapa">
-                <div class="etapa_numero">06</div>
-                <img src="./assets/step_produto_final.png" width="150px">
-                <h3>Na xícara</h3>
-                <p>Depois de torrado e moído, o café finalmente é preparado. Todo o caminho termina em uma xícara e uma boa prosa.</p>
-            </article>
-        </div>
-    </section>
-
-    <section class="fazenda" id="fazenda" aria-labelledby="fazenda-titulo">
-        <div class="fazenda_cabecalho">
-            <div>
-                <span class="section_label">De onde vem a Boa Prosa</span>
-                <h2 id="fazenda-titulo">O café começa bem <em>antes da xícara.</em></h2>
+                <article class="etapa">
+                    <div class="etapa_numero">06</div>
+                    <img src="./img/step_produto_final.png" alt="" width="160" height="160" loading="lazy">
+                    <h3>Na xícara</h3>
+                    <p>Depois de torrado e moído, o café finalmente é preparado. Todo o caminho termina em uma xícara e uma boa prosa.</p>
+                </article>
             </div>
-            <p>Entre montanhas, mãos experientes e colheitas cuidadosas, a fazenda é onde cada grão ganha a sua história.</p>
-        </div>
+        </section>
 
-        <div class="fazenda_galeria">
-            <figure class="foto_fazenda foto_paisagem">
-                <img src="./assets/fazenda_01.png" alt="Vista da fazenda de café entre montanhas" loading="lazy">
-            </figure>
-            <figure class="foto_fazenda foto_colheita">
-                <img src="./assets/fazenda_02.png" alt="Produtor entre pés de café maduros" loading="lazy">
-            </figure>
-            <figure class="foto_fazenda foto_trabalho">
-                <img src="./assets/fazenda_03.png" alt="Trabalhadores colhendo café na fazenda" loading="lazy">
-            </figure>
-            <figure class="foto_fazenda foto_graos">
-                <img src="./assets/fazenda_04.png" alt="Seleção manual dos frutos de café" loading="lazy">
-            </figure>
-            <figure class="foto_fazenda foto_produtor">
-                <img src="./assets/fazenda_05.png" alt="Produtor colhendo frutos de café" loading="lazy">
-            </figure>
-        </div>
-    </section>
-
-    <section class="perguntas" aria-labelledby="perguntas-titulo" id="perguntas">
-        <div class="perguntas_intro">
-            <span class="section_label" style="margin-bottom: 0px;">Perguntas frequentes</span>
-
-            <h2 id="perguntas-titulo">
-                Uma boa prosa<br>
-                começa por aqui.
-            </h2>
-
-            <p>
-                Encontre respostas para algumas das dúvidas mais comuns
-                sobre nossos cafés.
-            </p>
-        </div>
-
-        <div class="faq_lista">
-            <details class="faq_item">
-                <summary>
-                    <span>Como escolher o café ideal para mim?</span>
-                    <i aria-hidden="true"></i>
-                </summary>
-
-                <div class="faq_resposta">
-                    <p>
-                        Comece pelas notas que você mais gosta. O Clássico é
-                        mais achocolatado e encorpado, o Especial é frutado e
-                        o Origem é mais leve, delicado e floral.
-                    </p>
+        <section class="fazenda" id="fazenda" aria-labelledby="fazenda-titulo">
+            <div class="fazenda_cabecalho">
+                <div>
+                    <span class="section_label">De onde vem a Boa Prosa</span>
+                    <h2 id="fazenda-titulo">O café começa bem <em>antes da xícara.</em></h2>
                 </div>
-            </details>
+                <p>Entre montanhas, mãos experientes e colheitas cuidadosas, a fazenda é onde cada grão ganha a sua história.</p>
+            </div>
 
-            <details class="faq_item">
-                <summary>
-                    <span>Vocês moem o café na hora?</span>
-                    <i aria-hidden="true"></i>
-                </summary>
+            <div class="fazenda_galeria">
+                <figure class="foto_fazenda foto_paisagem">
+                    <img src="./img/fazenda_01.jpg" width="2400" height="1602" alt="Vista da fazenda de café entre montanhas" loading="lazy" data-ampliar="fazenda">
+                </figure>
+                <figure class="foto_fazenda foto_colheita">
+                    <img src="./img/fazenda_02.jpg" width="2400" height="1600" alt="Produtor entre pés de café maduros" loading="lazy" data-ampliar="fazenda">
+                </figure>
+                <figure class="foto_fazenda foto_trabalho">
+                    <img src="./img/fazenda_03.jpg" width="2048" height="1365" alt="Trabalhadores colhendo café na fazenda" loading="lazy" data-ampliar="fazenda">
+                </figure>
+                <figure class="foto_fazenda foto_graos">
+                    <img src="./img/fazenda_04.jpg" width="2400" height="1598" alt="Seleção manual dos frutos de café" loading="lazy" data-ampliar="fazenda">
+                </figure>
+                <figure class="foto_fazenda foto_produtor">
+                    <img src="./img/fazenda_05.jpg" width="2400" height="1590" alt="Produtor colhendo frutos de café" loading="lazy" data-ampliar="fazenda">
+                </figure>
+            </div>
+        </section>
 
-                <div class="faq_resposta">
-                    <p>
-                        Sim. Você pode escolher o café em grãos ou a moagem
-                        adequada para o seu método de preparo.
-                    </p>
+        <section class="perguntas" aria-labelledby="perguntas-titulo" id="perguntas">
+            <div class="perguntas_intro">
+                <span class="section_label">Perguntas frequentes</span>
+
+                <h2 id="perguntas-titulo">
+                    Uma boa prosa<br>
+                    começa por aqui.
+                </h2>
+
+                <p>
+                    Respostas para as dúvidas mais comuns sobre
+                    nossos cafés.
+                </p>
+            </div>
+
+            <div class="faq_lista">
+                <details class="faq_item">
+                    <summary>
+                        <span>Como escolher o café ideal para mim?</span>
+                        <i aria-hidden="true"></i>
+                    </summary>
+
+                    <div class="faq_resposta">
+                        <p>
+                            Comece pelas notas que você mais gosta. O Intenso e o
+                            Cerrado são encorpados e achocolatados, o Reserva e o
+                            Serra são mais frutados e o Aurora é leve e floral. Na
+                            dúvida, o Fazenda é um ótimo começo.
+                        </p>
+                    </div>
+                </details>
+
+                <details class="faq_item">
+                    <summary>
+                        <span>Vocês moem o café na hora?</span>
+                        <i aria-hidden="true"></i>
+                    </summary>
+
+                    <div class="faq_resposta">
+                        <p>
+                            Sim. Você pode escolher o café em grãos ou a moagem
+                            adequada para o seu método de preparo.
+                        </p>
+                    </div>
+                </details>
+
+                <details class="faq_item">
+                    <summary>
+                        <span>Como conservar o café depois de aberto?</span>
+                        <i aria-hidden="true"></i>
+                    </summary>
+
+                    <div class="faq_resposta">
+                        <p>
+                            Guarde a embalagem bem fechada, em um local fresco,
+                            seco e protegido da luz e do calor. Assim, o café
+                            preserva melhor seus aromas e sabores.
+                        </p>
+                    </div>
+                </details>
+
+                <details class="faq_item">
+                    <summary>
+                        <span>Posso presentear alguém com Boa Prosa?</span>
+                        <i aria-hidden="true"></i>
+                    </summary>
+
+                    <div class="faq_resposta">
+                        <p>
+                            Claro. Uma boa xícara de café é um convite para uma
+                            pausa especial e uma maneira simples de compartilhar
+                            carinho com alguém.
+                        </p>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <footer class="site_footer">
+            <div class="footer_linhas">
+                <div class="footer_apresentacao">
+                    <a href="#inicio" class="footer_marca">Boa Prosa</a>
+                    <p>Café especial que transforma conversas em bons momentos. Feito com carinho para quem valoriza uma boa prosa.</p>
                 </div>
-            </details>
-
-            <details class="faq_item">
-                <summary>
-                    <span>Como conservar o café depois de aberto?</span>
-                    <i aria-hidden="true"></i>
-                </summary>
-
-                <div class="faq_resposta">
-                    <p>
-                        Guarde a embalagem bem fechada, em um local fresco,
-                        seco e protegido da luz e do calor. Assim, o café
-                        preserva melhor seus aromas e sabores.
-                    </p>
+                <div class="footer_coluna">
+                    <span class="footer_titulo">Navegue</span>
+                    <a href="#historia">Nossa história</a>
+                    <a href="#cafes">Nossos cafés</a>
+                    <a href="#origem">Do grão à xícara</a>
+                    <a href="#fazenda">A fazenda</a>
+                    <a href="#perguntas">Perguntas</a>
                 </div>
-            </details>
-
-            <details class="faq_item">
-                <summary>
-                    <span>Posso presentear alguém com Boa Prosa?</span>
-                    <i aria-hidden="true"></i>
-                </summary>
-
-                <div class="faq_resposta">
-                    <p>
-                        Claro. Uma boa xícara de café é um convite para uma
-                        pausa especial e uma maneira simples de compartilhar
-                        carinho com alguém.
-                    </p>
+                <div class="footer_coluna">
+                    <span class="footer_titulo">Contato</span>
+                    <a href="mailto:ola@boaprosa.com.br">ola@boaprosa.com.br</a>
+                    <a href="https://wa.me/5599999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Boa%20Prosa%20e%20gostaria%20de%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
                 </div>
-            </details>
-        </div>
-    </section>
+                <div class="footer_coluna footer_horario">
+                    <span class="footer_titulo">Horário</span>
+                    <span class="footer_horario">Seg – Sex: 8h – 18h</span>
+                    <span class="footer_horario">Sáb: 9h – 14h</span>
+                    <span class="footer_horario">Dom: fechado</span>
+                </div>
+            </div>
 
-    <footer class="site_footer">
-        <div class="footer_linhas">
-            <div class="footer_apresentacao">
-                <a href="#inicio" class="footer_marca">Boa Prosa</a>
-                <p>Café especial que transforma conversas em bons momentos. Feito com carinho para quem valoriza uma boa prosa.</p>
+            <div class="footer_base">
+                <span>© 2026 Boa Prosa. Feito para boas pausas.</span>
+                <a href="#inicio">Voltar ao início ↑</a>
             </div>
-            <div class="footer_coluna">
-                <span class="footer_titulo">Navegue</span>
-                <a href="#historia">Nossa história</a>
-                <a href="#cafes">Nossos cafés</a>
-                <a href="#origem">Do grão à xícara</a>
-                <a href="#fazenda">A fazenda</a>
-                <a href="#perguntas">Perguntas</a>
-            </div>
-            <div class="footer_coluna">
-                <span class="footer_titulo">Contato</span>
-                <a href="mailto:ola@boaprosa.com.br">ola@boaprosa.com.br</a>
-                <a href="https://wa.me/5599999999999?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20caf%C3%A9%20da%20Boa%20Prosa." target="_blank" rel="noopener noreferrer">WhatsApp</a>
-                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
-            </div>
-            <div class="footer_coluna footer_horario">
-                <span class="footer_titulo">Horário</span>
-                <span class="footer_horario">Seg – Sex: 8h – 18h</span>
-                <span class="footer_horario">Sáb: 9h – 14h</span>
-                <span class="footer_horario">Dom: fechado</span>
-            </div>
-        </div>
+        </footer>
+    </div>
 
-        <div class="footer_base">
-            <span>© 2026 Boa Prosa. Feito para boas pausas.</span>
-            <a href="#inicio">Voltar ao início ↑</a>
-        </div>
-    </footer>
-    <script src="./script.js" defer></script>
+    <div class="foto_ampliada" role="dialog" aria-modal="true" aria-label="Foto ampliada" hidden>
+        <button type="button" class="foto_ampliada_fechar" aria-label="Fechar"></button>
+        <button type="button" class="foto_ampliada_seta foto_ampliada_anterior" aria-label="Foto anterior"></button>
+        <figure>
+            <img alt="">
+            <figcaption></figcaption>
+        </figure>
+        <button type="button" class="foto_ampliada_seta foto_ampliada_proxima" aria-label="Próxima foto"></button>
+    </div>
+
+    <script src="./script.js?v=6" defer></script>
 </body>
 </html>
